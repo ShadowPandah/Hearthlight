@@ -31,3 +31,10 @@ A new cell override contains no placed objects or navmeshes. If the group alread
 ### For developers
 
 Build with `dotnet build Hearthlight.sln -c Release`. The project pins Mutagen Skyrim 0.53.1 and Synthesis 0.35.5. This preview contains no game assets. A successful build does not verify the lighting in your game.
+
+## Contributors
+
+- [ShadowPandah](https://github.com/ShadowPandah) chose the compatibility goals and maintains this project.
+- [OpenAI Codex](https://github.com/codex) contributed the AI-generated implementation, documentation and checks.
+
+The linked mods and upstream tools belong to their respective authors.
