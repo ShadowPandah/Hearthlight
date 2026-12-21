@@ -1,0 +1,16 @@
+{
+  "Nickname": "Hearthlight - Lux and JK’s Sleeping Giant Inn",
+  "Visibility": "Visible",
+  "OneLineDescription": "Restores the Lux patch’s interior settings at the Sleeping Giant Inn in Riverwood.",
+  "LongDescription": "Uses the complete Lux and JK inn cell header. Keeps placements and navmeshes. Check competing lighting or ownership changes before use. AI-generated preview.",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [
+    "Skyrim.esm",
+    "JK's Sleeping Giant Inn.esp",
+    "Lux.esp",
+    "Lux - JK's Sleeping Giant inn patch.esp"
+  ],
+  "TargetedReleases": [
+    "SkyrimSE"
+  ]
+}
